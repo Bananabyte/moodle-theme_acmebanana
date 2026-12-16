@@ -76,12 +76,9 @@ Stylesheets are loaded in the order declared in `config.php`.
 ## JavaScript
 
 `javascript/masonry.js` contains jQuery Masonry 2.1.06. The front-page template
-expects this plugin to arrange `.coursebox` elements.
-
-Legacy compatibility note: `layout/frontpage.php` loads
-`javascript/jquery.masonry.min.js`, but this repository provides
-`javascript/masonry.js`. The reference should be updated to match the actual
-filename if the front page Masonry behavior is required.
+uses the plugin registered in `config.php` to arrange `.coursebox` elements in
+fluid columns. Front-page course boxes receive a narrower width in
+`style/course.css`.
 
 ## Installation
 

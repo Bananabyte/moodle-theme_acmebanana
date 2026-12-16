@@ -32,7 +32,6 @@ echo $OUTPUT->doctype() ?>
 	<link href='http://fonts.googleapis.com/css?family=Oswald:400,300,700' rel='stylesheet' type='text/css'>
     <meta name="description" content="<?php p(strip_tags(format_text($SITE->summary, FORMAT_HTML))) ?>" />
 	<script src="//ajax.googleapis.com/ajax/libs/jquery/1.6.1/jquery.min.js"></script>
-	<script src="<?php echo $CFG->wwwroot.'/theme/'.current_theme() ?>/javascript/jquery.masonry.min.js"></script>
     <?php echo $OUTPUT->standard_head_html() ?>
 </head>
 <body id="<?php p($PAGE->bodyid) ?>" class="<?php p($PAGE->bodyclasses.' '.join(' ', $bodyclasses)) ?>">
@@ -72,7 +71,9 @@ echo $OUTPUT->doctype() ?>
 							  $('#container').masonry({
 								// options
 								itemSelector : '.coursebox',
-								columnWidth : 32%
+								columnWidth : function(containerWidth) {
+									return containerWidth * 0.32;
+								}
 							  });
 							});
 							</script>

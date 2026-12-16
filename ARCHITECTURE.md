@@ -44,9 +44,9 @@ footer, custom menu, or login information.
 ## Front-page enhancement
 
 The front-page template loads jQuery and calls Masonry on `#container`,
-selecting `.coursebox` elements with a 32% column width. This behavior is
-controlled in `layout/frontpage.php`; the vendored Masonry implementation is in
-`javascript/masonry.js`.
+selecting `.coursebox` elements with a fluid 32% column width. The plugin is
+registered through `$THEME->javascripts` in `config.php`; the front-page course
+box width is set in `style/course.css` so each box fits one Masonry column.
 
 ## Theme asset conventions
 
@@ -69,5 +69,4 @@ This is a Moodle 2.x-era theme. It uses:
 
 Porting to a modern Moodle version requires compatibility testing against the
 target Moodle core API, layout conventions, renderer output, and CSS/JavaScript
-build system. The filename mismatch in the front-page Masonry reference should
-also be resolved before attempting front-page verification.
+build system.

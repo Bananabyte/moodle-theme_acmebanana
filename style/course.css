@@ -6,6 +6,11 @@
 	
 	
 }
+
+.pagelayout-frontpage #container .coursebox {
+	width: 30%;
+}
+
 .coursebox .info {
 	background: #F2A637;
 	display: block;
